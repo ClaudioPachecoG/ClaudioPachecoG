@@ -126,31 +126,6 @@ Sistema voltado ao cadastro e monitoramento de áreas de reflorestamento e biodi
   <img src="https://placehold.co/1200x1/30363D/30363D.png" width="100%" height="1">
 </p>
 
-<img src="https://api.iconify.design/lucide/car-front.svg?color=%23C0C7D1" width="26"/> Sistema de Gerenciamento de Estacionamento
-
-
-Projeto acadêmico voltado ao gerenciamento das operações de estacionamento, com funcionalidades relacionadas ao controle de veículos e à organização dos registros.
-
-- Participação: desenvolvimento e documentação do sistema.
-- Tecnologias: [INSERIR TECNOLOGIAS UTILIZADAS].
-
-"Repositório do projeto" (LINK_DO_REPOSITORIO_ESTACIONAMENTO)
-
-<p align="center">
-  <img src="https://placehold.co/1200x1/30363D/30363D.png" width="100%" height="1">
-</p>
-
-<img src="https://api.iconify.design/lucide/recycle.svg?color=%23FB923C" width="22"/> Descarte Solidário
-
-
-Projeto com foco na conscientização e organização do descarte adequado de materiais, incentivando práticas sustentáveis e facilitando o acesso a informações sobre descarte.
-
-- Participação: [INSERIR SUA CONTRIBUIÇÃO].
-- Tecnologias: [INSERIR TECNOLOGIAS UTILIZADAS].
-
-"Repositório do projeto" (LINK_DO_REPOSITORIO_DESCARTE)
-
-
 ---
 
 <h2>  
