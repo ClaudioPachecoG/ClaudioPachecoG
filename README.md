@@ -79,8 +79,8 @@ com soluções tecnológicas.
   Conhecimentos  
 </h2>
 
-- Linguagens principais: Java e JavaScript.
-- Conhecimentos básicos: Python, C, C#, HTML, CSS, PHP e SQL.
+- Linguagens principais: Java, JavaScript, HTML e CSS,.
+- Conhecimentos básicos: Python, C, C#, PHP e SQL.
 - Desenvolvimento: Front-End e Interfaces Gráficas.
 - Banco de dados: PostgreSQL, MySQL e SQLite.
 - Versionamento: Git e GitHub.
