@@ -122,10 +122,6 @@ Sistema voltado ao cadastro e monitoramento de áreas de reflorestamento e biodi
 
 "Repositório do projeto" (LINK_DO_REPOSITORIO_REFLORESTAMENTO)
 
-<p align="center">
-  <img src="https://placehold.co/1200x1/30363D/30363D.png" width="100%" height="1">
-</p>
-
 ---
 
 <h2>  
